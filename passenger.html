@@ -43,7 +43,7 @@
 import{initializeApp}from"https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
 import{getAuth,signInAnonymously}from"https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
 import{getFirestore,doc,collection,onSnapshot,setDoc,addDoc,serverTimestamp,query,orderBy,limit}from"https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
-const firebaseConfig={apiKey:"AIzaSyDQkGie9EHcjG81IWxez_vxPue4zfFnZbk",authDomain:"infinite-flight-companion.firebaseapp.com",projectId:"infinite-flight-companion",storageBucket:"infinite-flight-companion.firebasestorage.app",messagingSenderId:"208265827432",appId:"1:208265827432:web:72d8d6d7e2ce38ec1017dd"};
+const firebaseConfig={apiKey:"AIzaSyDQgKie9EHcjG81IWxez_vxPue4zfFnZbk",authDomain:"infinite-flight-companion.firebaseapp.com",projectId:"infinite-flight-companion",storageBucket:"infinite-flight-companion.firebasestorage.app",messagingSenderId:"208265827432",appId:"1:208265827432:web:72d8d6d7e2ce38ec1017dd"};
 const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app),$=id=>document.getElementById(id),code=new URLSearchParams(location.search).get("code");
 let passenger=null,flightId=null,chatUid=null,map=null,aircraftMarker=null,routeLine=null,chatUnsub=null,liveUnsub=null,audioUnsub=null,passengerUnsub=null,audioEnabled=false,musicAudio=null,currentAnnouncement=null,lastAudioIds=new Set(),firstAudioSnapshot=true;
 const audioPath=(folder,file)=>`audio/${folder}/${file}.mp3`;
